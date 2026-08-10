@@ -322,6 +322,8 @@ NOTE: Endpoint creation fails if platform services aren't enabled for your tenan
 
 After you have configured an endpoint, you can use its URN to configure a platform service.
 
+After you create a webhook endpoint, StorageGRID sends the following test message to verify that the endpoint is reachable: {"testMessage":"StorageGRID Test Message"}. You can ignore this test message.
+
 .Related information
 
 * link:specifying-urn-for-platform-services-endpoint.html[Specify URN for platform services endpoint]
