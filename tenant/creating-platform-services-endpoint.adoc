@@ -17,9 +17,12 @@ You must create at least one endpoint of the correct type before you can enable 
 * Platform services were enabled for your tenant account by a StorageGRID administrator.
 * You belong to a user group that has the link:tenant-management-permissions.html[Manage endpoints or Root access permission].
 * The resource referenced by the platform services endpoint has been created:
- ** CloudMirror replication: S3 bucket
- ** Event notification: Amazon Simple Notification Service (Amazon SNS) topic, Kafka topic, or webhook endpoint
- ** Search notification: Elasticsearch index, if the destination cluster isn't configured to automatically create indexes.
+** CloudMirror replication: S3 bucket
+** Event notification: Amazon Simple Notification Service (Amazon SNS) topic, Kafka topic, or webhook endpoint
++
+NOTE: After you create a webhook endpoint, StorageGRID sends the following test message to verify that the endpoint is reachable: {"testMessage":"StorageGRID Test Message"}. You can ignore this test message.
+
+** Search notification: Elasticsearch index, if the destination cluster isn't configured to automatically create indexes.
 * You have the information about the destination resource:
  ** Host and port for the Uniform Resource Identifier (URI)
 +
@@ -322,8 +325,6 @@ NOTE: Endpoint creation fails if platform services aren't enabled for your tenan
 
 After you have configured an endpoint, you can use its URN to configure a platform service.
 
-After you create a webhook endpoint, StorageGRID sends the following test message to verify that the endpoint is reachable: {"testMessage":"StorageGRID Test Message"}. You can ignore this test message.
-
 .Related information
 
 * link:specifying-urn-for-platform-services-endpoint.html[Specify URN for platform services endpoint]
@@ -335,6 +336,8 @@ After you create a webhook endpoint, StorageGRID sends the following test messag
 * link:configuring-search-integration-service.html[Configure search integration service]
 
 * link:../network/external-communications.html[Ports used for external communications]
+
+// 2026 AUG 10, SGRIDDOC-271
 // 2025 MAR 21, SGWS-35516
 // 2024 MAR 19, SGRIDDOC-7
 // 2023 SEP 15, SGWS-25330
