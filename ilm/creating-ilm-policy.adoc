@@ -243,7 +243,7 @@ Alternatively, you can activate a single policy from the *ILM* > *Policy tags* p
 --
 .Activate multiple policies
 --
-To activate multiple policies, you must create policy tags and assign a policy to each tag. You can create a maximum of 10 policy tags for your grid.
+To activate multiple policies, you must create policy tags and assign a policy to each tag. You can create a maximum of 40 policy tags for your grid.
 
 TIP: When multiple policy tags are in use, if tenants frequently reassign policy tags to buckets, grid performance might be impacted. If you have untrusted tenants, consider using only the Default policy tag.
 
@@ -267,4 +267,5 @@ NOTE: Tag names and descriptions are visible to tenants. Choose values that will
 
 link:example-6-changing-ilm-policy.html[Example 6: Changing an ILM policy]
 
+// 2026 AUG 25, SGRIDDOC-281
 // 2025 AUG 20, SGRIDDOC-189
