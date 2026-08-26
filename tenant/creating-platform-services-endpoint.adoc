@@ -20,7 +20,7 @@ You must create at least one endpoint of the correct type before you can enable 
 ** CloudMirror replication: S3 bucket
 ** Event notification: Amazon Simple Notification Service (Amazon SNS) topic, Kafka topic, or webhook endpoint
 +
-NOTE: After you create a webhook endpoint, StorageGRID sends the following test message to verify that the endpoint is reachable: {"testMessage":"StorageGRID Test Message"}. You can ignore these test messages.
+NOTE: After you save a webhook endpoint, StorageGRID sends the following test message to verify that the endpoint is reachable: `{"testMessage":"StorageGRID Test Message"}`. You can ignore these test messages.
 
 ** Search notification: Elasticsearch index, if the destination cluster isn't configured to automatically create indexes.
 * You have the information about the destination resource:

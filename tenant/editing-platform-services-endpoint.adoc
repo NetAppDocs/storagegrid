@@ -46,6 +46,6 @@ NOTE: The Client private key must be in OpenSSL encrypted format or unencrypted 
 ** A success message appears if the endpoint can be reached using the specified credentials. The connection to the endpoint is verified from one node at each site.
 ** An error message appears if endpoint validation fails. Modify the endpoint to correct the error, and then select *Test and save changes*.
 
-NOTE: After you edit a webhook endpoint, StorageGRID sends the following test message to verify that the endpoint is reachable: {"testMessage":"StorageGRID Test Message"}. You can ignore these test messages.
+NOTE: After you save a webhook endpoint, StorageGRID sends the following test message to verify that the endpoint is reachable: `{"testMessage":"StorageGRID Test Message"}`. You can ignore these test messages.
 
 // 2026 AUG 10, SGRIDDOC-271
