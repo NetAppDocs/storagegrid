@@ -32,16 +32,20 @@ The endpoint details page appears.
 +
 NOTE: You can't change an endpoint's URN after the endpoint has been created.
 
- .. To change the display name for the endpoint, select the edit icon image:icon_edit_tm.png[Edit Icon].
- .. As needed, change the URI.
- .. As needed, change the authentication type.
-  *** For Access Key authentication, change the key as necessary by selecting *Edit S3 key* and pasting a new access key ID and secret access key. If you need to cancel your changes, select *Revert S3 key edit*.
-  *** For CAP (C2S Access Portal) authentication, change the temporary credentials URL or optional client private key passphrase and upload new certificate and key files as needed.
+.. To change the display name for the endpoint, select the edit icon image:icon_edit_tm.png[Edit Icon].
+.. As needed, change the URI.
+.. As needed, change the authentication type.
+*** For Access Key authentication, change the key as necessary by selecting *Edit S3 key* and pasting a new access key ID and secret access key. If you need to cancel your changes, select *Revert S3 key edit*.
+*** For CAP (C2S Access Portal) authentication, change the temporary credentials URL or optional client private key passphrase and upload new certificate and key files as needed.
 +
 NOTE: The Client private key must be in OpenSSL encrypted format or unencrypted private key format.
 
- .. As needed, change the method for verifying certificates.
+.. As needed, change the method for verifying certificates.
 
 . Select *Test and save changes*.
- ** A success message appears if the endpoint can be reached using the specified credentials. The connection to the endpoint is verified from one node at each site.
- ** An error message appears if endpoint validation fails. Modify the endpoint to correct the error, and then select *Test and save changes*.
+** A success message appears if the endpoint can be reached using the specified credentials. The connection to the endpoint is verified from one node at each site.
+** An error message appears if endpoint validation fails. Modify the endpoint to correct the error, and then select *Test and save changes*.
+
+NOTE: After you save a webhook endpoint, StorageGRID sends the following test message to verify that the endpoint is reachable: `{"testMessage":"StorageGRID Test Message"}`. You can ignore these test messages.
+
+// 2026 AUG 10, SGRIDDOC-271
