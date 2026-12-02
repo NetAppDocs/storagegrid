@@ -40,7 +40,7 @@ ILM policy tags:: If you want to allow tenants to easily switch between multiple
 +
 For example, you might have three tags named Gold, Silver, and Bronze. You can assign an ILM policy to each tag, based on how long and where that policy stores objects. Tenants can choose which policy to use by tagging their buckets. A bucket tagged Gold is managed by the Gold policy and receives the Gold level of data protection and performance.
 
-NOTE: You can link:../ilm/creating-ilm-policy.html#activate-ilm-policy[create a maximum of 10 policy tags] for your grid.
+NOTE: You can link:../ilm/creating-ilm-policy.html#activate-ilm-policy[create a maximum of 40 policy tags] for your grid.
 
 Default ILM policy tag:: A default ILM policy tag is automatically created when you install StorageGRID. Every grid must have one active policy that is assigned to the Default tag. The default policy applies to any untagged S3 buckets.
 
@@ -98,3 +98,5 @@ NOTE: The All Storage Nodes storage pool is automatically created during the ins
 * Make sure that the rules in the policy are in the correct order. When the policy is activated, new and existing objects are evaluated by the rules in the order listed, starting at the top. For example, if the first rule in a policy matches an object, that object will not be evaluated by any other rule.
 * The last rule in every ILM policy is the default ILM rule, which can't use any filters. If an object has not been matched by another rule, the default rule controls where that object is placed and for how long it is retained.
 * Before activating a new policy, review any changes that the policy is making to the placement of existing objects. Changing an existing object's location might result in temporary resource issues when the new placements are evaluated and implemented.
+
+// 2026 AUG 25, SGRIDDOC-281
