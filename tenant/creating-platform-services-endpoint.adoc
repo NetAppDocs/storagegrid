@@ -17,9 +17,9 @@ You must create at least one endpoint of the correct type before you can enable 
 * Platform services were enabled for your tenant account by a StorageGRID administrator.
 * You belong to a user group that has the link:tenant-management-permissions.html[Manage endpoints or Root access permission].
 * The resource referenced by the platform services endpoint has been created:
- ** CloudMirror replication: S3 bucket
- ** Event notification: Amazon Simple Notification Service (Amazon SNS) topic, Kafka topic, or webhook endpoint
- ** Search notification: Elasticsearch index, if the destination cluster isn't configured to automatically create indexes.
+** CloudMirror replication: S3 bucket
+** Event notification: Amazon Simple Notification Service (Amazon SNS) topic, Kafka topic, or webhook endpoint
+** Search notification: Elasticsearch index, if the destination cluster isn't configured to automatically create indexes.
 * You have the information about the destination resource:
  ** Host and port for the Uniform Resource Identifier (URI)
 +
@@ -318,7 +318,12 @@ When you select *mTLS*, these options become available.
 * A success message appears if the endpoint can be reached using the specified credentials. The connection to the endpoint is validated from one node at each site.
 * An error message appears if endpoint validation fails. If you need to modify the endpoint to correct the error, select *Return to endpoint details* and update the information. Then, select *Test and create endpoint*.
 +
-NOTE: Endpoint creation fails if platform services aren't enabled for your tenant account. Contact your StorageGRID administrator.
+[NOTE]
+====
+* Endpoint creation fails if platform services aren't enabled for your tenant account. Contact your StorageGRID administrator.
+
+* After you save a webhook endpoint, StorageGRID sends the following test message to verify that the endpoint is reachable: `{"testMessage":"StorageGRID Test Message"}`. You can ignore these test messages.
+====
 
 After you have configured an endpoint, you can use its URN to configure a platform service.
 
@@ -333,6 +338,8 @@ After you have configured an endpoint, you can use its URN to configure a platfo
 * link:configuring-search-integration-service.html[Configure search integration service]
 
 * link:../network/external-communications.html[Ports used for external communications]
+
+// 2026 AUG 10, SGRIDDOC-271
 // 2025 MAR 21, SGWS-35516
 // 2024 MAR 19, SGRIDDOC-7
 // 2023 SEP 15, SGWS-25330

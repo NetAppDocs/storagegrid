@@ -31,5 +31,9 @@ The Platform services endpoints page appears and shows the list of platform serv
 The endpoint details page appears.
 
 . Select *Test connection*.
- ** A success message appears if the endpoint can be reached using the specified credentials. The connection to the endpoint is validated from one node at each site.
- ** An error message appears if endpoint validation fails. If you need to modify the endpoint to correct the error, select *Configuration* and update the information. Then, select *Test and save changes*.
+** A success message appears if the endpoint can be reached using the specified credentials. The connection to the endpoint is validated from one node at each site.
+** An error message appears if endpoint validation fails. If you need to modify the endpoint to correct the error, select *Configuration* and update the information. Then, select *Test and save changes*. 
+
+NOTE: After you save a webhook endpoint, StorageGRID sends the following test message to verify that the endpoint is reachable: `{"testMessage":"StorageGRID Test Message"}`. You can ignore these test messages.
+
+// 2026 AUG 10, SGRIDDOC-271
